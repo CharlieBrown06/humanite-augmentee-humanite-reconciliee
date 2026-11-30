@@ -1,0 +1,153 @@
+{
+  "commun": {
+    "part_adultes": 0.8,
+    "croissance_base": 0.012,
+    "croissance_population": 0.0,
+    "inflation": 0.02,
+    "fraction_fiscalisable": 0.5,
+    "taux_prelevement": 0.25,
+    "part_propriete_nationale": 0.8,
+    "perte_recettes_composition": 0.015,
+    "cout_transition": 0.025,
+    "reserve_agri_ecologie": 0.0003,
+    "part_recettes_reserve": 0.15,
+    "part_epargne_fonds": 0.2,
+    "rendement_reel_fonds": 0.025,
+    "part_gain_dependant_calcul": 0.35,
+    "mw_par_milliard": 0.5,
+    "prix_ref_mwh": 80,
+    "sensibilite_adoption": 0.35
+  },
+  "pays": {
+    "FR": {
+      "part_adultes": 0.79845991
+    },
+    "US": {
+      "part_adultes": 0.78,
+      "croissance_base": 0.018
+    }
+  },
+  "scenarios": [
+    {
+      "nom": "prudent",
+      "productivite_ia": 0.002,
+      "perte_heures_max": 0.018
+    },
+    {
+      "nom": "central",
+      "productivite_ia": 0.005,
+      "perte_heures_max": 0.015
+    },
+    {
+      "nom": "haut",
+      "productivite_ia": 0.009,
+      "perte_heures_max": 0.01
+    }
+  ],
+  "physique_france": {
+    "u": 0.8,
+    "pue": 1.2,
+    "wue": 0.3,
+    "eau_indirecte_l_kwh": 0.7,
+    "carbone_kg_kwh": 0.025,
+    "terrain_ha_mw": 0.08,
+    "ingenieurs_mw": 1.5,
+    "energie_twh": 10,
+    "raccordement_mw": 1500,
+    "eau_directe_m3": 1000000,
+    "eau_indirecte_m3": 6000000,
+    "carbone_t": 250000,
+    "terrain_non_agri_ha": 100,
+    "ingenieurs": 1500,
+    "protection_alimentaire": true,
+    "protection_ecologique": true,
+    "prix_mwh": 70,
+    "facteur_saison_seche": 1.5,
+    "eau_mois_sec_m3": 125000,
+    "agriculture_indice": 1.0,
+    "agriculture_plancher": 1.0
+  },
+  "physique_pays": {
+    "US": {
+      "prix_mwh": 80,
+      "carbone_kg_kwh": 0.3,
+      "carbone_t": 2500000
+    },
+    "DE": {
+      "prix_mwh": 100,
+      "carbone_kg_kwh": 0.25,
+      "carbone_t": 2500000
+    }
+  },
+  "mutualisations": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "solidarite": 0.5,
+  "mediane_ref_spa": 22638,
+  "sortie_france": [
+    {
+      "nom": "accord_favorable",
+      "ecart_pib_autres": 0.01,
+      "part_pib_cooperation": 0.05,
+      "continuite_industrielle": 1,
+      "taux_recettes_marginal": 0.4,
+      "economies_ue": 9.5,
+      "transition_ue": 2,
+      "interets_ue": 1,
+      "transit": 0.5,
+      "energie_fiscale": 0,
+      "agriculture": 0.5,
+      "defense": 0.5,
+      "delta_prix_electricite": -10
+    },
+    {
+      "nom": "accord_approfondi",
+      "ecart_pib_autres": 0,
+      "part_pib_cooperation": 0.05,
+      "continuite_industrielle": 0.98,
+      "taux_recettes_marginal": 0.4,
+      "economies_ue": 9.5,
+      "transition_ue": 3,
+      "interets_ue": 3,
+      "transit": 0.2,
+      "energie_fiscale": 0,
+      "agriculture": 0.5,
+      "defense": 0,
+      "delta_prix_electricite": -5
+    },
+    {
+      "nom": "accords_sectoriels",
+      "ecart_pib_autres": -0.01,
+      "part_pib_cooperation": 0.05,
+      "continuite_industrielle": 0.9,
+      "taux_recettes_marginal": 0.4,
+      "economies_ue": 9.5,
+      "transition_ue": 3,
+      "interets_ue": 3,
+      "transit": 0.2,
+      "energie_fiscale": 0,
+      "agriculture": 0.5,
+      "defense": 0,
+      "delta_prix_electricite": -5
+    },
+    {
+      "nom": "frictions_fortes",
+      "ecart_pib_autres": -0.03,
+      "part_pib_cooperation": 0.05,
+      "continuite_industrielle": 0.8,
+      "taux_recettes_marginal": 0.4,
+      "economies_ue": 9.5,
+      "transition_ue": 3,
+      "interets_ue": 3,
+      "transit": 0.2,
+      "energie_fiscale": 0,
+      "agriculture": 0.5,
+      "defense": 0,
+      "delta_prix_electricite": -5
+    }
+  ]
+}
